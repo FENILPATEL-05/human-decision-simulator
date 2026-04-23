@@ -1,0 +1,50 @@
+// =========================================================================
+// NARS Rule File — Human Decision-Making Simulator
+// =========================================================================
+// Format: Narsese 1.6
+//   Beliefs:  <S --> P>. %frequency;confidence%
+//   Goals:    <S --> P>! %frequency;confidence%
+//   Comments: // single-line
+//
+// These rules encode the agent's world-knowledge.  They are loaded into
+// the NARS belief base at startup (both the Python and OpenNARS backends).
+// =========================================================================
+
+// -------------------------------------------------------------------------
+// ACTION → OUTCOME rules  (what each action achieves)
+// -------------------------------------------------------------------------
+<study --> pass_exam>. %1.00;0.90%
+<rest --> recover_energy>. %1.00;0.90%
+<eat --> reduce_hunger>. %1.00;0.90%
+
+// -------------------------------------------------------------------------
+// STATE → NEED rules  (what urgent states require)
+// -------------------------------------------------------------------------
+<energy_low --> need_rest>. %1.00;0.90%
+<hunger_high --> need_food>. %1.00;0.90%
+<deadline_high --> urgency>. %1.00;0.90%
+<stress_high --> need_rest>. %1.00;0.85%
+
+// -------------------------------------------------------------------------
+// OUTCOME → GOAL rules  (how outcomes serve goals)
+// -------------------------------------------------------------------------
+<pass_exam --> [goal]>. %1.00;0.90%
+<maintain_health --> [goal]>. %1.00;0.90%
+
+// -------------------------------------------------------------------------
+// OUTCOME → HEALTH rules  (health maintenance chain)
+// -------------------------------------------------------------------------
+<recover_energy --> maintain_health>. %1.00;0.90%
+<reduce_hunger --> maintain_health>. %0.90;0.80%
+
+// -------------------------------------------------------------------------
+// URGENCY → PRIORITY rules  (deadline forces study priority)
+// -------------------------------------------------------------------------
+<urgency --> prioritize_study>. %1.00;0.85%
+<prioritize_study --> study>. %0.90;0.80%
+
+// -------------------------------------------------------------------------
+// CONFLICT RESOLUTION:  health beats study when critically low
+// -------------------------------------------------------------------------
+<need_rest --> rest>. %1.00;0.85%
+<need_food --> eat>. %1.00;0.85%
