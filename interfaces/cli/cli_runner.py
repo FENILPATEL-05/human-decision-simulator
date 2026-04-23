@@ -1,10 +1,18 @@
 """
 Interface layer: CLI runner.
 
+Human Decision Simulator — NARS Cognitive Agent
+© 2026 Fenil Patel. All rights reserved.
+https://github.com/FENILPATEL-05/human-decision-simulator
+
 Provides a rich, colour-coded terminal interface for the Human Decision
 Simulator.  The runner accepts command-line arguments to select scenarios,
 set the number of steps, control refresh rate, and enable verbose NARS
 inference traces.
+
+NOTICE: This software is proprietary and confidential. Unauthorized copying,
+modification, or distribution is strictly prohibited. For licensing inquiries,
+please contact: fenilpatel5211@gmail.com
 
 Usage::
 
@@ -151,6 +159,10 @@ def _print_footer(loop: AgentLoop) -> None:
     print(f"  Final state: energy={final.energy:.1f}  "
           f"stress={final.stress:.1f}  hunger={final.hunger:.1f}")
     print(f"{_C['cyan']}{'═' * 56}{_C['reset']}")
+    print()
+    print(f"{_C['dim']}  Human Decision Simulator — NARS Cognitive Agent{_C['reset']}")
+    print(f"{_C['dim']}  © 2026 Fenil Patel. All rights reserved.{_C['reset']}")
+    print(f"{_C['dim']}  github.com/FENILPATEL-05/human-decision-simulator{_C['reset']}")
     print()
 
 

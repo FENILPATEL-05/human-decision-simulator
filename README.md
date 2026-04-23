@@ -1,14 +1,26 @@
-# 🧠 Human Decision Simulator — NARS Cognitive Agent
+<div align="center">
 
-An autonomous cognitive agent that simulates **human-like decision-making** under
-uncertainty, conflicting goals, and limited reasoning resources, powered by
-**Non-Axiomatic Reasoning System (NARS)** inference.
+# 🧠 Human Decision Simulator - NARS Cognitive Agent
+
+[![GitHub](https://img.shields.io/badge/GitHub-FENILPATEL--05-181717?logo=github)](https://github.com/FENILPATEL-05/human-decision-simulator)
+[![License](https://img.shields.io/badge/License-Proprietary-red)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.35%2B-FF4B4B?logo=streamlit)](https://streamlit.io/)
+[![Status](https://img.shields.io/badge/Status-Active-brightgreen)](README.md)
+
+An advanced cognitive simulation engine that models human-like decisions under uncertainty,
+combining NARS-based reasoning, dynamic goal arbitration, and real-time interactive visualization.
+
+🚀 [Quick Start](#setup) | 🧩 [Key Features](#key-features) | 🏗️ [Architecture](#architecture) | 📖 [Documentation](#project-structure)
+
+</div>
 
 ---
 
 ## 📋 Table of Contents
 
-- [Project Overview](#project-overview)
+- [Overview](#overview)
+- [Key Features](#key-features)
 - [Architecture](#architecture)
 - [Project Structure](#project-structure)
 - [Setup](#setup)
@@ -18,10 +30,12 @@ uncertainty, conflicting goals, and limited reasoning resources, powered by
 - [Configuration](#configuration)
 - [Using OpenNARS](#using-opennars)
 - [Running Tests](#running-tests)
+- [License](#license)
+- [Contact](#contact)
 
 ---
 
-## Project Overview
+## 📋 Overview
 
 The agent maintains three internal state variables (energy, stress, hunger) and one
 categorical variable (deadline urgency). At each simulation step it must choose
@@ -39,6 +53,20 @@ Two goals compete at all times:
 
 The NARS engine performs multi-hop deductive inference over these goals and the
 agent's current perceptual state to derive the most desirable action.
+
+---
+
+## Key Features
+
+✅ **NARS-Powered Reasoning** — Non-Axiomatic Reasoning System for bounded rationality  
+✅ **Multi-Goal Arbitration** — Dynamic priority balancing between competing objectives  
+✅ **Realistic State Management** — Energy, stress, hunger with realistic action effects  
+✅ **Layered Architecture** — Clean separation of concerns (domain, application, infrastructure)  
+✅ **Real-Time GUI** — Interactive Streamlit dashboard with live visualizations  
+✅ **CLI Interface** — Rich terminal UI for headless operation  
+✅ **Extensible Rules** — Define custom NARS rules in Narsese notation  
+✅ **Comprehensive Testing** — Unit tests, integration tests, and example test cases  
+✅ **Production-Ready** — Proper logging, error handling, and configuration management  
 
 ---
 
@@ -333,4 +361,45 @@ pytest tests/ -v --cov=. --cov-report=term-missing
 
 ## License
 
-MIT — free to use, modify, and distribute.
+**PROPRIETARY SOFTWARE** — © 2026 Fenil Patel. All rights reserved.
+
+This software is **proprietary and confidential**. Unauthorized access, copying,
+modification, or distribution is strictly prohibited without explicit written permission.
+
+### Usage Rights
+
+✅ **Permitted for:**
+- Personal research and learning
+- Non-commercial academic evaluation
+- Internal evaluation (authorized parties only)
+
+❌ **NOT Permitted without written consent:**
+- Commercial use
+- Modification or derivative works
+- Distribution, reselling, or licensing
+- Reverse engineering or decompilation
+- Competing product creation
+
+### Attribution Requirement
+
+Any academic publication, presentation, or documentation referencing this project
+**MUST include clear attribution**:
+
+> "Human Decision Simulator — NARS Cognitive Agent © 2026 Fenil Patel"
+
+**For licensing inquiries, permits, or commercial use**, contact:
+📧 [fenilpatel5211@gmail.com](mailto:fenilpatel5211@gmail.com)
+
+See [LICENSE](LICENSE) for complete legal terms.
+
+---
+
+## Contact
+
+**Author:** Fenil Patel  
+**Email:** [fenilpatel5211@gmail.com](mailto:fenilpatel5211@gmail.com)  
+**Repository:** [github.com/FENILPATEL-05/human-decision-simulator](https://github.com/FENILPATEL-05/human-decision-simulator)  
+
+---
+
+**Last Updated:** April 23, 2026
